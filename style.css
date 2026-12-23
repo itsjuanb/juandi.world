@@ -18,7 +18,7 @@
 
 :root {
     --orange: #ff791e;
-    --ink: #080808;
+    --ink: #000000;
     --rule: #303037;
     --paper: #fff;
     --display: Anton, Impact, sans-serif;
@@ -747,10 +747,28 @@ footer p {
     font-size: 0.68rem;
 }
 
-.anolegraphic-footer-link {
+.photo-footer {
     position: absolute;
     right: 24px;
     bottom: 18px;
+    display: block;
+    width: 46px;
+    height: 46px;
+    z-index: 2;
+}
+
+.photo-footer img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 180ms ease;
+}
+
+.anolegraphic-footer-link {
+    position: absolute;
+    right: 24px;
+    bottom: 76px;
     display: block;
     width: 46px;
     height: 46px;

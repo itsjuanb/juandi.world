@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#30323d">
+  <title>The Gallery — itsjuanb.</title>
+  <meta name="description" content="the gallery">
+  <link rel="preload" href="photos/discomasthead.png" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body id="top">
+  <header>
+    <nav aria-label="Gallery">
+      <a href="#featured">Featured</a><span aria-hidden="true">|</span>
+      <a href="#collections">Collections</a><span aria-hidden="true">|</span>
+      <a href="#info">Info</a><span aria-hidden="true">|</span>
+      <a href="../">Main website</a>
+    </nav>
+    <div class="masthead">
+      <img src="photos/discomasthead.png" alt="Close-up of a disco ball reflecting warm light" fetchpriority="high">
+      <h1>The Gallery</h1>
+      <div class="signature">itsjuanb.</div>
+    </div>
+  </header>
+
+  <main>
+    <section id="featured" aria-labelledby="featured-title">
+      <h2 id="featured-title">Featured</h2>
+      <div class="strip">
+        <a data-photo="ridges" href="photos/ridges.png"><img src="photos/ridges.png" alt="Fine golden ridges curving across a dark surface"></a>
+        <a data-photo="candle" href="photos/candle.png"><img src="photos/candle.png" alt="Candlelight reflected in glass against a green glow"></a>
+        <a data-photo="crystals" href="photos/crystals.png"><img src="photos/crystals.png" alt="Light shining through pink glass crystals"></a>
+      </div>
+      <div class="strip">
+        <a data-photo="bluebasketball" href="photos/bluebasketball.png"><img loading="lazy" src="photos/bluebasketball.png" alt="A basketball under blue LEDs"></a>
+        <a data-photo="trackball" href="photos/trackball.png"><img loading="lazy" src="photos/trackball.png" alt="Red trackball glowing beneath a line of lights"></a>
+        <a data-photo="santatrain" href="photos/santatrain.png"><img loading="lazy" src="photos/santatrain.png" alt="A miniature Christmas train beside a snowy village"></a>
+      </div>
+      <div class="strip">
+        <a data-photo="palm" href="photos/palm.png"><img loading="lazy" src="photos/palm.png" alt="A palm silhouetted against the cloudy night sky"></a>
+        <a data-photo="redcarrito" href="photos/redcarrito.png"><img loading="lazy" src="photos/redcarrito.png" alt="A model sports car lit in deep red"></a>
+        <a data-photo="moment" href="photos/moment.png"><img loading="lazy" src="photos/moment.png" alt="A silhouetted figure in a blur of reflected light"></a>
+      </div>
+    </section>
+
+    <section id="collections" aria-labelledby="collections-title">
+      <div class="collage">
+        <h2 id="collections-title" aria-label="Collections"><span>C</span><span>o</span><span>l</span><span>l</span><span>e</span><span>c</span><span>t</span><span>i</span><span>o</span><span>n</span><span>s</span></h2>
+        <a href="photos/pinetree.png" data-album="holidays" class="holidays">
+          <img loading="lazy" src="photos/pinetree.png" alt="Christmas tree seen from below">
+          <span>Holi<br>days</span>
+        </a>
+        <a href="photos/bongos.png" data-album="mundane" class="mundane">
+          <img loading="lazy" src="photos/bongos.png" alt="A pair of wooden bongos">
+          <span>Mundane Things</span>
+        </a>
+        <a href="photos/moment.png" data-album="moments" class="moments">
+          <img loading="lazy" src="photos/moment.png" alt="A figure framed by reflections">
+          <span>Moments in Time</span>
+        </a>
+        <a href="photos/anoleleaves.png" data-album="wild" class="wild">
+          <img loading="lazy" src="photos/anoleleaves.png" alt="An anole resting on bright green leaves at night">
+          <span>Wild<br>Things</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="info" aria-labelledby="info-title">
+      <div class="info-copy">
+        <h2 id="info-title">Info</h2>
+        <p class="gear">Equipment:<br>Samsung Galaxy S24 Ultra</p>
+        <p class="edit">Do you edit?</p>
+        <p class="answer">Only occasionally, use Paint.NET for light edits. Edited photos are marked in the gallery. Most are straight from the camera.</p>
+        <p class="wip">Collections is currently WIP.<br>Will be finished soon.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="end">
+      <small>© itsjuanb.</small>
+      <p>End</p>
+      <a href="#top">Back to top</a>
+      <a href="https://itsjuanb.github.io/">Main website</a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="caption" id="viewer">
+    <button class="close" type="button" aria-label="Close viewer" autofocus>X</button>
+    <figure>
+      <img id="photo" alt="">
+      <figcaption id="caption" aria-live="polite"></figcaption>
+    </figure>
+    <button type="button" class="prev" aria-label="Previous photo"></button>
+    <button type="button" class="next" aria-label="Next photo"></button>
+  </dialog>
+</body>
+</html>
